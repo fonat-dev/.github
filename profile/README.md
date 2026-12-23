@@ -12,6 +12,8 @@ FONAT builds software you can run yourself, with the AI services you choose and 
 
 A browser extension and local helper that fact-checks text you select, using your own ChatGPT plan. FONAT then re-fetches every cited source itself and checks that the quoted sentence is really there. Only sources with a matching quote count as verified. The verdicts come from the AI model you use, not from FONAT.
 
+Get it for [Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/lbhokdiipinabmpmijcekndoddfdmmpf). The Chrome Web Store version is in review.
+
 Apache License 2.0 · [verify.fonat.dev](https://verify.fonat.dev)
 
 ## Other products
